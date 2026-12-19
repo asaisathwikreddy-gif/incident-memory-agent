@@ -1,3 +1,5 @@
 streamlit
 hindsight-client
 python-dotenv
+pandas
+reportlab
